@@ -110,9 +110,6 @@ A self-improving token optimization tool for AI coding agents. It compresses ver
 
 <div align="center">
 
-<a href="https://github.com/Bauvater">
-  <img height="175" src="https://github-readme-stats.vercel.app/api?username=Bauvater&amp;show_icons=true&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;icon_color=8B5CF6&amp;text_color=C9D1D9&amp;rank_icon=github" alt="Bauvater's GitHub statistics" />
-</a>
 <a href="https://github.com/Bauvater?tab=repositories">
   <img height="175" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Bauvater&amp;layout=compact&amp;langs_count=6&amp;hide_border=true&amp;bg_color=0D1117&amp;title_color=A78BFA&amp;text_color=C9D1D9" alt="Most used languages in public repositories" />
 </a>
