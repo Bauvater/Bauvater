@@ -4,7 +4,7 @@
 
 <div align="center">
 
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&amp;height=220&amp;color=0:0B1020,50:312E81,100:7C3AED&amp;text=BAUVATER&amp;fontColor=FFFFFF&amp;fontSize=65&amp;fontAlignY=38&amp;desc=Developer%20%7C%20AI%20%7C%20Automation&amp;descAlignY=60&amp;descSize=17&amp;animation=fadeIn" alt="Bauvater — Developer, AI and Automation" />
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0B1020,50:312E81,100:7C3AED&height=220&text=BAUVATER&fontColor=FFFFFF&fontSize=65&fontAlignY=42&animation=fadeIn" alt="Bauvater" />
 
 <a href="https://github.com/Bauvater">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&amp;weight=600&amp;size=19&amp;duration=2800&amp;pause=1200&amp;color=8B5CF6&amp;center=true&amp;vCenter=true&amp;width=600&amp;lines=Building+intelligent+software.;Turning+ideas+into+working+systems.;Making+complex+things+simpler." alt="Building intelligent software. Turning ideas into working systems. Making complex things simpler." />
